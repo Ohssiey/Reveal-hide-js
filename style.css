@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: fantasy;
+}
+
+body {
+    background: cornflowerblue;
+    color: papayawhip;
+}
+
+.container {
+    display:  flex;
+    padding: 50px;
+}
+
+#reveal-btn {
+    border: solid 1px papayawhip;
+    background: cornflowerblue;
+    border-radius: 1.5rem;
+    color: papayawhip;
+    padding: 150px;
+    margin-right: 20px;
+    font-size: 20px;
+}
+
+#hidden-content {
+    border: solid 1px papayawhip;
+    border-radius: 1.5rem;
+    padding: 20px;
+}
+
+.hidden-content {
+    display: none;
+}
+
+.hidden-content.reveal-btn {
+    display: block;
+}
